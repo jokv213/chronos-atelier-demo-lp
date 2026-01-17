@@ -1,0 +1,8 @@
+{
+  "name": "chronos-atelier-demo-lp",
+  "version": 2,
+  "public": false,
+  "github": {
+    "silent": true
+  }
+}
